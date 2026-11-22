@@ -1,0 +1,76 @@
+{
+  "verified_on": "2026-11-22",
+  "base_commit": "603ed0a914d06a2264d60f8b78aca8ca9935e961",
+  "scope": "Replace the six generated photographs, including repeated montage and hover uses, while preserving the approved page design, copy and JavaScript.",
+  "usage": "Licensed illustrative stock photography for the existing portfolio concept. These photographs do not document Doral, its venue, entrants or an awarded trophy, and do not imply endorsement.",
+  "processing": "Ordinary resizing, WebP encoding and responsive cropping only. No generative edits, retouching, recoloring or image generation.",
+  "photos": [
+    {
+      "files": ["assets/hero.webp", "assets/hero-mobile.webp"],
+      "author": "Renith R",
+      "source": "https://unsplash.com/photos/woman-holding-tennis-ball-and-racket-MLU_X1d3ofQ",
+      "original": "https://images.unsplash.com/photo-1545809074-59472b3f5ecc",
+      "published": "2018-12-26",
+      "camera": "Canon EOS 600D",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "adaptation": "Resized and encoded as WebP; separate portrait crop for mobile."
+    },
+    {
+      "files": ["assets/portrait.webp"],
+      "author": "Renith R",
+      "source": "https://unsplash.com/photos/woman-playing-tennis-on-court-from-above-A9VpotrPr1k",
+      "original": "https://images.unsplash.com/photo-1545151414-8a948e1ea54f",
+      "published": "2018-12-18",
+      "camera": "Canon EOS 600D",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "adaptation": "Resized and encoded as WebP; responsive object-fit crop."
+    },
+    {
+      "files": ["assets/tenista.webp"],
+      "author": "Andrew Heald",
+      "source": "https://unsplash.com/photos/a-man-swinging-a-tennis-racquet-on-a-tennis-court-q-lz1KZw640",
+      "original": "https://images.unsplash.com/photo-1714840961998-8d6c02ace00b",
+      "published": "2024-05-04",
+      "camera": "Nikon D810",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "adaptation": "Resized and encoded as WebP; responsive object-fit crop."
+    },
+    {
+      "files": ["assets/court.webp"],
+      "author": "Ryan Searle",
+      "source": "https://unsplash.com/photos/aerial-photo-of-tennis-court-surrounded-with-trees-qjrjJnFypa0",
+      "original": "https://images.unsplash.com/photo-1499510318569-1a3d67dc3976",
+      "published": "2017-07-08",
+      "camera": "DJI FC220",
+      "location": "Frampton, Dorset, England; not the Doral venue.",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "adaptation": "Resized and encoded as WebP; responsive object-fit crop."
+    },
+    {
+      "files": ["assets/gear.webp"],
+      "author": "Guilherme Maggieri",
+      "source": "https://unsplash.com/photos/tennis-racket-and-ball-on-field-OH5g9IgcMWs",
+      "original": "https://images.unsplash.com/photo-1542144582-1ba00456b5e3",
+      "published": "2018-11-13",
+      "camera": "Apple iPhone 6s",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "adaptation": "Resized and encoded as WebP; responsive object-fit crop."
+    },
+    {
+      "files": ["assets/trophy.webp"],
+      "author": "cottonbro studio",
+      "source": "https://www.pexels.com/photo/person-holding-a-trophy-on-wooden-table-top-6565248/",
+      "original": "https://images.pexels.com/photos/6565248/pexels-photo-6565248.jpeg",
+      "published": "2021-01-22",
+      "camera": "Fujifilm X-T4",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "adaptation": "Resized and encoded as WebP; responsive object-fit crop."
+    }
+  ]
+}
